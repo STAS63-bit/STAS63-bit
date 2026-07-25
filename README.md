@@ -7,7 +7,7 @@
 
 - 🔎 **[Поиск кодов ошибок SITRAK](https://megadata.pro/codes)** — 7847 DTC / SPN / FMI, расшифровка EN + RU
 - ⚡ **[Тренажёр «Электрика SITRAK»](https://megadata.pro/electrika)** — сечение и падение, схема цепи, обжим, тест
-- 🤖 **Бот-диагност 24/7** — [Telegram](https://t.me/megamechanika_bot) · [MAX](https://max.ru/id6318226040_2_bot)
+- 🤖 **Бот-диагност 24/7** — [Telegram](https://t.me/megamechanika_bot) · [MAX](https://max.ru/id6318226040_bot)
 - 📡 **[Канал «МегаМеханика SITRAK»](https://t.me/MegaMehanika_sitrak_remont)** — инженерные разборы систем
 
 ### 📦 Открытые данные
